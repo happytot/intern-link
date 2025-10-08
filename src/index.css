@@ -1,0 +1,123 @@
+/* Font Imports */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Satoshi:wght@700&display=swap');
+
+/* ======================== */
+/* BASE & LAYOUT STYLES     */
+/* ======================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: white;
+    box-sizing: border-box;
+    /* ASSUMES 'img' folder is in the 'public' directory of your Vite project */
+    background-image: url("src/assets/desktop-bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed; /* Keeps background from scrolling with content */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Wrapper for all content except header and footer */
+.main-content-wrapper {
+    flex-grow: 1; /* This pushes the footer down */
+    width: 100%;
+    padding-top: 80px; /* Space for the fixed header (Mobile) */
+}
+
+.main-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    box-sizing: border-box;
+    margin: 0 auto; /* Center the container on mobile */
+}
+
+/* ======================== */
+/* HEADER STYLES            */
+/* ======================== */
+header {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: rgb(4, 44, 54);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.intern-part {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.link-part {
+    font-family: 'Satoshi', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* ======================== */
+/* FOOTER STYLES            */
+/* ======================== */
+footer {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 50px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.copyright {
+    font-size: 14px;
+    color: #ccc;
+    margin: 0;
+}
+
+
+/* ======================== */
+/* Desktop Styles (Shared)  */
+/* ======================== */
+@media (min-width: 768px) {
+    /* Header Desktop */
+    header {
+        padding: 20px 50px;
+    }
+
+    nav {
+        justify-content: flex-start;
+    }
+
+    .logo {
+        font-size: 32px;
+    }
+
+    .intern-part, .link-part {
+        font-size: 30px;
+    }
+
+    /* Layout Desktop */
+    .main-content-wrapper {
+        padding-top: 100px;
+    }
+
+    .main-container {
+        max-width: 900px;
+        padding: 40px;
+    }
+}

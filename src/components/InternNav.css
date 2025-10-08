@@ -1,0 +1,47 @@
+/* src/components/InternNav.css */
+
+.intern-nav {
+    background-color: #f8f9fa; /* Light background for the secondary nav */
+    border-bottom: 1px solid #e9ecef;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    /* Note: If you want it sticky, you can add: 
+    position: sticky;
+    top: 60px; /* Adjust based on your main header height */
+    z-index: 1000;
+}
+
+.nav-links-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-start; /* Links aligned to the left */
+    gap: 25px;
+    padding: 0 20px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-link:hover {
+    background-color: #e2e6ea;
+    color: #333;
+}
+
+/* --- Active Link Styling --- */
+.nav-link.active {
+    background-color: #EE7428; /* Your primary accent color */
+    color: white;
+    font-weight: 600;
+}
+
+.nav-link.active:hover {
+    background-color: #e25c09; /* Slightly darker on hover for active link */
+    color: white;
+}
